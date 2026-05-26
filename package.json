@@ -1,6 +1,6 @@
 {
   "name": "@booga/vgrid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "8px-grid policy engine. Lints utility-class projects for spacing violations, raw palette refs, and repeated patterns. Telemetry, preflight gate, and programmatic API.",
   "type": "module",
   "bin": {
