@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
 import { readFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { ZodError } from "zod";

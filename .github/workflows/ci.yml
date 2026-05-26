@@ -52,13 +52,8 @@ jobs:
 
       - name: scrub
         run: |
-          # Scrub gate uses the umbrella repo's tooling.
-          # Fetch the script standalone (the per-package repo doesn't carry it; one source of truth).
-          curl -fsSL \
-            https://raw.githubusercontent.com/<org>/<tooling-repo>/main/pre-commit-scrub.sh \
-            -o /tmp/scrub.sh
-          chmod +x /tmp/scrub.sh
-          bash /tmp/scrub.sh .
+          # In-repo scrub gate (canonical script bundled per package).
+          bash .github/scripts/scrub.sh .
 
       - name: build
         run: bun run build

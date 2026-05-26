@@ -13,7 +13,7 @@ npm install -D @booga/vgrid
 | Command | Description |
 |---|---|
 | `vgrid check [glob]` | Scan files, print violations. Exit 0 = clean, 1 = violations, 2 = error. |
-| `vgrid preflight` | Strict mode — exits non-zero on any violation or repeat candidate. Wire as pre-publish gate. |
+| `vgrid preflight` | Strict mode: exits non-zero on any violation or repeat candidate. Wire as pre-publish gate. |
 | `vgrid telemetry` | Aggregate class usage to JSON. |
 | `vgrid map` | Print active policy (allowed classes, whitelisted 4px, palette tokens). |
 
@@ -38,7 +38,7 @@ All fields except `unit` are optional. `unit` must be `8`.
 ## Policy
 
 - **8px grid**: spacing utilities with values that map to non-multiples of 8px are flagged (`p-1` = 4px, `p-3` = 12px, `p-0.5` = 2px). Even values are clean (`p-2` = 8px, `p-4` = 16px).
-- **Raw palette**: `bg-red-500`, `text-blue-300`, etc. — any utility with a numeric shade suffix. Use design tokens instead.
+- **Raw palette**: `bg-red-500`, `text-blue-300`, etc.; any utility with a numeric shade suffix. Use design tokens instead.
 - **Repeats**: class names appearing more than `repeatThreshold` times surface as refactor candidates.
 
 ## Programmatic API

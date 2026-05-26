@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
 import type { GridPolicy } from "./schema.js";
 import type { ScanResult } from "./types.js";
 import { scan } from "./scanner.js";

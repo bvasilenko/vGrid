@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
 import { describe, it, expect } from "vitest";
 import { isSpacingViolation } from "../src/policy.js";
 import { DEFAULT_POLICY } from "../src/schema.js";

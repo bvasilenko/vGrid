@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
 export { GridPolicySchema, DEFAULT_POLICY } from "./schema.js";
 export type { GridPolicy } from "./schema.js";
 export type {

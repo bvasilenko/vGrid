@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
 import { describe, it, expect } from "vitest";
 import { isPaletteViolation } from "../src/policy.js";
 import { GridPolicySchema } from "../src/schema.js";

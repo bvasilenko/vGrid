@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
 import { describe, it, expect } from "vitest";
 import { renderCheckReport, renderMapReport } from "../src/reporter.js";
 import { DEFAULT_POLICY, GridPolicySchema } from "../src/schema.js";

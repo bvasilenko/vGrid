@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
 import chalk from "chalk";
 import { relative } from "node:path";
 import type { RepeatCandidate, ScanResult, Violation } from "./types.js";
